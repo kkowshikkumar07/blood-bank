@@ -1,0 +1,69 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blood Donation App</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🩸 Blood Donate</h1>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#form">Donate</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <section class="hero">
+      <div>
+        <h2>Donate Blood, Save Lives</h2>
+        <p>Your single donation can save up to three lives. Be a hero today.</p>
+        <button onclick="scrollToForm()">Become a Donor</button>
+      </div>
+      <div>
+        <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png" alt="Blood Donate" />
+      </div>
+    </section>
+
+    <section class="cards">
+      <div class="card">
+        <h3>Why Donate?</h3>
+        <p>Blood donation helps accident victims and patients.</p>
+      </div>
+      <div class="card">
+        <h3>Who Can Donate?</h3>
+        <p>Healthy individuals aged 18–65.</p>
+      </div>
+      <div class="card">
+        <h3>Safe Process</h3>
+        <p>Donation is safe and supervised.</p>
+      </div>
+    </section>
+
+    <form id="form">
+      <h2>Donor Registration</h2>
+      <div class="form-group">
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="number" id="age" placeholder="Age" required />
+        <select id="blood">
+          <option>A+</option><option>B+</option><option>O+</option><option>AB+</option>
+        </select>
+        <input type="text" id="city" placeholder="City" required />
+      </div>
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+  <footer>© 2026 Blood Donate App</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
